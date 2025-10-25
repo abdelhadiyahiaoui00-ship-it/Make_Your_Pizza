@@ -1,0 +1,12 @@
+﻿# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Application config files (if you want to ignore)
+# App.config
